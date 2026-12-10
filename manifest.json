@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "local.prompt-preflight",
+  "name": "需求整理",
+  "version": "0.1.0",
+  "description": "发送前整理当前草稿、对比改写并手动回填。",
+  "main": "main.js",
+  "renderer": "renderer/index.mjs",
+  "rendererActions": ["composer.readDraft", "composer.replaceDraft", "plugin.call"],
+  "rendererCallMethods": ["start", "status", "discard"],
+  "permissions": ["renderer.extension", "agent.complete", "models.list"],
+  "engines": { "piDesktop": ">=0.24.0" },
+  "activationEvents": ["onStartup"]
+}
